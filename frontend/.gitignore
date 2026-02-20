@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules
+
+# Production build
+/dist
+
+
+
+# Optional npm cache directory
+.npm
+
+# Editor directories and files
+.vscode/
+.idea/
+
+# Mac system files
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
